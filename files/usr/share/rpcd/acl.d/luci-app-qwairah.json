@@ -1,0 +1,32 @@
+{
+  "luci-app-qwairah": {
+    "description": "QWAIRAH permissions",
+    "read": {
+      "file": {
+        "/etc/qwairah_tg.conf": ["read"],
+        "/proc/meminfo": ["read"],
+        "/tmp/sysinfo/model": ["read"],
+        "/sys/class/net": ["list", "read"],
+        "/sys/class/net/*": ["list", "read"],
+        "/sys/class/net/*/operstate": ["read"],
+        "/sys/class/net/*/speed": ["read"],
+        "/sys/class/net/*/duplex": ["read"]
+      },
+      "uci": ["system", "luci", "network", "wireless"]
+    },
+    "write": {
+      "file": {
+        "/etc/qwairah_tg.conf": ["write"]
+      },
+      "exec": {
+        "/bin/sh": ["exec"],
+        "/bin/ping": ["exec"],
+        "/usr/bin/curl": ["exec"],
+        "/usr/bin/qwairah-tg-notify.sh": ["exec"],
+        "/usr/bin/qwairah-tg-watch.sh": ["exec"],
+        "/etc/init.d/qwairah-tg": ["exec"]
+      },
+      "uci": ["system", "luci", "network", "wireless"]
+    }
+  }
+}

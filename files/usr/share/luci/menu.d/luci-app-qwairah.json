@@ -1,0 +1,6 @@
+{
+  "admin/qwairah": {"title": "QWAIRAH", "order": 15, "action": {"type": "firstchild"}},
+  "admin/qwairah/quicksetup": {"title": "Quick Setup", "order": 1, "action": {"type": "view", "path": "qwairah/quicksetup"}},
+  "admin/qwairah/tools": {"title": "Ping & Speed", "order": 2, "action": {"type": "view", "path": "qwairah/tools"}},
+  "admin/qwairah/telegram": {"title": "Telegram Bot", "order": 3, "action": {"type": "view", "path": "qwairah/telegram"}}
+}
